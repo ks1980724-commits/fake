@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ニュース本文専用のスタイル */
+        .news-body {
+            max-width: 700px; /* 読みやすい1行の長さに制限 */
+            margin: 40px auto;
+            padding: 0 20px;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            color: #333;
+            line-height: 1.8; /* 行間を広めに取って可読性をアップ */
+        }
+
+        /* タイトル・メタ情報 */
+        .article-title {
+            font-size: 2rem;
+            font-weight: bold;
+            line-height: 1.3;
+            margin-bottom: 15px;
+        }
+
+        .article-meta {
+            font-size: 0.9rem;
+            color: #666;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* リード文（冒頭の要約） */
+        .lead-text {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #444;
+        }
+
+        /* 中見出し（セクションの区切り） */
+        h2 {
+            font-size: 1.5rem;
+            position: relative;
+            padding-left: 15px;
+            border-left: 5px solid #d32f2f; /* ニュースらしいアクセントカラー */
+            margin: 40px 0 20px;
+        }
+
+        /* 段落 */
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* 画像とキャプション */
+        .article-figure {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .article-figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        .caption {
+            display: block;
+            font-size: 0.85rem;
+            color: #777;
+            margin-top: 10px;
+        }
+
+        /* 引用（関係者のコメントなど） */
+        blockquote {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            font-style: italic;
+            position: relative;
+        }
+
+        blockquote::before {
+            content: "“";
+            font-size: 3rem;
+            color: #ddd;
+            position: absolute;
+            top: -10px;
+            left: 10px;
+        }
+
+        /* 箇条書き */
+        .news-list {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 20px 20px 20px 40px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 600px) {
+            .article-title { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<article class="news-body">
+    <h1 class="article-title">【号外】景雲中学校で大規模火災、全校生徒が逃げ遅れか　校舎全域に煙、救助活動は困難を極める</h1>
+    
+    <div class="article-meta">
+        2026年2月17日 15:38配信 | 社会部 速報班
+    </div>
+
+    <!-- リード文 -->
+    <div class="lead-text">
+        17日午前10時ごろ、釧路市立景雲中学校で発生した火災で、避難指示が出されたものの、爆発的な延焼により全校生徒および教職員が校舎内に取り残される事態となっています。消防によれば、主要な避難経路がすべて炎と煙に包まれており、「避難が完全に遮断された」との絶望的な報告が入っています。
+    </div>
+
+    <!-- 本文 -->
+    <p>
+        現場からの情報によりますと、出火直後に発生したバックドラフト現象とみられる爆発により、中央階段および非常階段が瞬時に炎上しました。校庭への避難を完了できた生徒の姿は確認されておらず、数百人が教室内に留まっているとみられます。
+        [釧路市消防局](https://www.city.kushiro.lg.jp)は、道内各地の消防署に応援を要請し、過去最大規模の救助体制を敷いています。
+    </p>
+
+    <figure class="article-figure">
+        <div style="width:100%; height:300px; background:linear-gradient(45deg, #222, #000); display:flex; align-items:center; justify-content:center; color:#ff3333; font-weight:bold; font-size:1.5rem;">
+            シグナルが検出されませんでした。
+        </div>
+        <figcaption class="caption">▲ 窓から激しく噴き出す炎。屋上付近には救助を求める人影が多数確認できる（15時12分 ヘリより撮影）</figcaption>
+    </figure>
+
+    <h2>1. 絶たれた避難経路</h2>
+    <p>
+        通常、火災時には避難計画に基づきグラウンドへ集結する手はずとなっていましたが、今回は出火場所が1階および2階の中央部であったため、すべての動線が機能不全に陥った模様です。教室に閉じ込められた生徒らは、カーテンを繋ぎ合わせるなどして窓からの脱出を試みていますが、転落の危険もあり混乱が続いています。
+    </p>
+
+    <blockquote>
+        「校舎の窓から一斉に悲鳴が上がりました。誰一人として外に出てくることができず、ただ窓際で手を振っているのが見えます。中からは爆発音が何度も聞こえて…信じられません。」
+        <cite>— 学校の向かいに住む目撃者の証言</cite>
+    </blockquote>
+
+    <h2>2. 極めて深刻な救助状況</h2>
+    <p>
+        現在、現場では以下の最悪のシナリオが懸念されており、一刻を争う状況です。
+    </p>
+
+    <ul class="news-list">
+        <li>全校生徒・教職員計約310人の安否が不明</li>
+        <li>校舎の老朽化による床・天井の崩落の危険性</li>
+        <li>煙の充満による広範囲での一酸化炭素中毒</li>
+    </ul>
+
+    <p>
+        北海道知事は自衛隊に対し[災害派遣要請](https://www.mod.go.jp)を検討しており、事態は戦後最悪の学校火災へと発展する恐れがあります。現在、学校周辺の[Google マップ](https://www.google.com)上の交通は完全に麻痺しており、近隣住民には速やかな避難が呼びかけられています。
+    </p>
+</article>
+
+</body>
+</html>
